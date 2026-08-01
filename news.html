@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsSummary</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="news.css">
+</head>
+
+<body class="news-body">
+    <nav class="news-nav">
+        <div class="news-brand">
+            <img src="./media (2).jpg" alt="PressClub logo">
+            <h2>NewsSummary</h2>
+        </div>
+
+        <div class="news-nav-links">
+            <a href="news.html?category=local">Local News</a>
+            <a href="news.html?category=national">National News</a>
+            <a href="news.html?category=international">International News</a>
+            <a href="news.html?category=academic">World Academic News</a>
+            <a href="news.html?category=sports">Sports News</a>
+        </div>
+    </nav>
+
+    <main class="news-layout">
+        <aside class="news-sidebar">
+            <h3>Categories</h3>
+            <div class="category-list">
+                <a href="news.html?category=local">Local News</a>
+                <a href="news.html?category=national">National News</a>
+                <a href="news.html?category=international">International News</a>
+                <a href="news.html?category=academic">World Academic News</a>
+                <a href="news.html?category=sports">Sports News</a>
+            </div>
+        </aside>
+
+        <section class="news-content">
+            <div class="news-header">
+                <p id="categoryLabel">News</p>
+                <h1 id="pageTitle">Latest Updates</h1>
+            </div>
+
+            <div id="statusMessage" class="status-message" aria-live="polite"></div>
+
+            <div class="date-toolbar">
+                <button id="prevDayBtn" class="nav-day-btn" type="button">← Previous day</button>
+                <input id="datePicker" type="date" aria-label="Pick a date" />
+                <button id="nextDayBtn" class="nav-day-btn" type="button">Next day →</button>
+            </div>
+
+            <div id="articles" class="articles-grid"></div>
+
+            <div id="articleDetail" class="article-detail"></div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://unpkg.com/docx@8.1.0/build/index.umd.js"></script>
+    <script src="./news.js"></script>
+</body>
+
+</html>
